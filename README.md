@@ -50,9 +50,9 @@
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:image.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Preview</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/image?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Preview</h2>
 
-### <img src="https://api.iconify.design/lucide:layout-dashboard.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Home — Dashboard & Search
+### <img src="https://hylab.vercel.app/api/icons/layout-dashboard?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Home — Dashboard & Search
 
 <p align="center">
   <img src="public/screenshots/home.png" alt="Hydra1mage Home" width="100%">
@@ -60,7 +60,7 @@
 
 Tool groups (Edit / Optimize / Enhance / Inspect), live search, drag-and-drop zone and persistent preview. Pick any tool — your image follows you.
 
-### <img src="https://api.iconify.design/lucide:crop.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Crop — Precision Editor
+### <img src="https://hylab.vercel.app/api/icons/crop?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Crop — Precision Editor
 
 <p align="center">
   <img src="public/screenshots/crop.png" alt="Crop" width="100%">
@@ -68,7 +68,7 @@ Tool groups (Edit / Optimize / Enhance / Inspect), live search, drag-and-drop zo
 
 Cropper.js powered, free-form + presets (1:1, 4:3, 16:9, 9:16, 21:9), live dimension readout and full-resolution export.
 
-### <img src="https://api.iconify.design/lucide:arrow-left-right.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Convert — 11 Formats
+### <img src="https://hylab.vercel.app/api/icons/arrow-left-right?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Convert — 11 Formats
 
 <p align="center">
   <img src="public/screenshots/convert.png" alt="Convert" width="100%">
@@ -76,7 +76,7 @@ Cropper.js powered, free-form + presets (1:1, 4:3, 16:9, 9:16, 21:9), live dimen
 
 PNG, JPG, WebP, AVIF, GIF, BMP, TIFF, ICO, ICNS, SVG, PDF. Quality control and correct ICO headers.
 
-### <img src="https://api.iconify.design/lucide:sparkles.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Effects — 15 Filters
+### <img src="https://hylab.vercel.app/api/icons/sparkles?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Effects — 15 Filters
 
 <p align="center">
   <img src="public/screenshots/effects.png" alt="Effects" width="100%">
@@ -84,7 +84,7 @@ PNG, JPG, WebP, AVIF, GIF, BMP, TIFF, ICO, ICNS, SVG, PDF. Quality control and c
 
 Blur, sharpen, emboss, noise, vignette, grayscale, sepia, pixelate, duotone, posterize, edge-detect, oil paint, invert and more.
 
-### <img src="https://api.iconify.design/lucide:sliders-horizontal.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Adjust — Pro Grade
+### <img src="https://hylab.vercel.app/api/icons/sliders-horizontal?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Adjust — Pro Grade
 
 <p align="center">
   <img src="public/screenshots/adjust.png" alt="Adjust" width="100%">
@@ -92,24 +92,24 @@ Blur, sharpen, emboss, noise, vignette, grayscale, sepia, pixelate, duotone, pos
 
 6 presets (Natural / Bright / Warm / Cool / Vivid / Dramatic) + 8 sliders (exposure, temperature, tint, highlights, shadows, vibrance, gamma, sharpness) with live preview.
 
-### <img src="https://api.iconify.design/lucide:info.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Info — Metadata Dashboard
+### <img src="https://hylab.vercel.app/api/icons/info?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Info — Metadata Dashboard
 
 Dominant palette (click to copy HEX), brightness distribution, quick stats, file / dimension / technical breakdown — computed locally.
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:gem.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Why Hydra1mage</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/gem?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Why Hydra1mage</h2>
 
 | Principle | How it’s enforced |
 |---|---|
-| **<img src="https://api.iconify.design/lucide:shield-check.svg?color=%23B8926A" width="14" height="14" style="vertical-align: middle;" /> Privacy-first** | No upload. Every operation uses `Canvas`, `createObjectURL`, `toBlob` in the browser. |
-| **<img src="https://api.iconify.design/lucide:zap.svg?color=%23B8926A" width="14" height="14" style="vertical-align: middle;" /> Instant** | Turbopack dev, 11 static routes, no server round-trip. |
-| **<img src="https://api.iconify.design/lucide:badge-check.svg?color=%23B8926A" width="14" height="14" style="vertical-align: middle;" /> Professional** | Deep modules, typed APIs, consistent design tokens. |
-| **<img src="https://api.iconify.design/lucide:accessibility.svg?color=%23B8926A" width="14" height="14" style="vertical-align: middle;" /> Accessible** | Keyboard `Ctrl+Z` / `Ctrl+Y`, ARIA labels, `prefers-color-scheme` auto theme. |
+| **<img src="https://hylab.vercel.app/api/icons/shield-check?color=b8926a&size=32" width="14" height="14" style="vertical-align: middle;" /> Privacy-first** | No upload. Every operation uses `Canvas`, `createObjectURL`, `toBlob` in the browser. |
+| **<img src="https://hylab.vercel.app/api/icons/zap?color=b8926a&size=32" width="14" height="14" style="vertical-align: middle;" /> Instant** | Turbopack dev, 11 static routes, no server round-trip. |
+| **<img src="https://hylab.vercel.app/api/icons/badge-check?color=b8926a&size=32" width="14" height="14" style="vertical-align: middle;" /> Professional** | Deep modules, typed APIs, consistent design tokens. |
+| **<img src="https://hylab.vercel.app/api/icons/accessibility?color=b8926a&size=32" width="14" height="14" style="vertical-align: middle;" /> Accessible** | Keyboard `Ctrl+Z` / `Ctrl+Y`, ARIA labels, `prefers-color-scheme` auto theme. |
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:layout-grid.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Features</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/layout-grid?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Features</h2>
 
 | # | Tool | Route | Highlights |
 |---|---|---|---|
@@ -128,7 +128,7 @@ Dominant palette (click to copy HEX), brightness distribution, quick stats, file
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:layers.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Tech Stack</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/layers?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Tech Stack</h2>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -149,9 +149,9 @@ Dominant palette (click to copy HEX), brightness distribution, quick stats, file
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:building-2.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Architecture</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/building-2?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Architecture</h2>
 
-### <img src="https://api.iconify.design/lucide:package.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Deep Modules `src/lib/image/`
+### <img src="https://hylab.vercel.app/api/icons/package?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Deep Modules `src/lib/image/`
 
 Split from 1116-LOC `image-utils.ts` into focused facade:
 
@@ -168,18 +168,18 @@ lib/image/
   index.ts      # barrel
 ```
 
-### <img src="https://api.iconify.design/lucide:brain.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> State `ImageContext`
+### <img src="https://hylab.vercel.app/api/icons/brain?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> State `ImageContext`
 
 - Single `historyRef: ImageHistory` — no scattered states
 - Atomic `{file, url}` with `useRef` + `useEffect` revoke
 - `handleFileSelect / Clear / Undo / Redo / Jump` + `Ctrl+Z` / `Ctrl+Y`
 
-### <img src="https://api.iconify.design/lucide:hook.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Hooks
+### <img src="https://hylab.vercel.app/api/icons/workflow?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Hooks
 
 - `useImageLoader` — safe dimensions
 - `useCanvasPreview` — canvas lifecycle
 
-### <img src="https://api.iconify.design/lucide:puzzle.svg?color=%23B8926A" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Components
+### <img src="https://hylab.vercel.app/api/icons/puzzle?color=b8926a&size=32" width="18" height="18" style="vertical-align: middle; margin-right: 6px;" /> Components
 
 ```
 navigation/  nav-items.ts, Logo.tsx, DesktopTopBar.tsx, MobileNav.tsx, FloatingDock.tsx (68px, timeline)
@@ -189,7 +189,7 @@ tools/       AdjustTool.tsx, EffectsTool.tsx, InfoTool.tsx, ...
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:palette.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Design System</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/palette?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Design System</h2>
 
 - **Tokens** `globals.css`: `--bg-primary / --bg-elevated`, `--text-primary / -muted`, `--border`, `--accent`
 - **Theme**: blocking `ThemeScript` in `<head>` + `matchMedia` listener — no FOUC
@@ -199,7 +199,7 @@ tools/       AdjustTool.tsx, EffectsTool.tsx, InfoTool.tsx, ...
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:folder-tree.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Project Structure</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/folder-tree?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Project Structure</h2>
 
 ```
 Hydra1mage/
@@ -216,7 +216,7 @@ Hydra1mage/
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:rocket.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Getting Started</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/rocket?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Getting Started</h2>
 
 ### Prerequisites
 
@@ -243,7 +243,7 @@ npm run start
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:terminal.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Scripts</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/terminal?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Scripts</h2>
 
 | Script | Purpose |
 |---|---|
@@ -254,7 +254,7 @@ npm run start
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:globe.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Deployment & SEO</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/globe?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Deployment & SEO</h2>
 
 - **Vercel** — `vercel.json`, static output
 - **Per-route** `layout.tsx` metadata (OG `1200×630`, Twitter, canonical)
@@ -263,7 +263,7 @@ npm run start
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:hand-heart.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Contributing</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/hand-heart?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Contributing</h2>
 
 PRs welcome!
 
@@ -278,7 +278,7 @@ Keep it client-side, follow `var(--*)` tokens and `ToolHeader`/`ToolCard` primit
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:map.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Roadmap</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/map?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> Roadmap</h2>
 
 - [ ] Batch queue for resize/compress
 - [ ] WASM AVIF tuning
@@ -288,7 +288,7 @@ Keep it client-side, follow `var(--*)` tokens and `ToolHeader`/`ToolCard` primit
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:scale.svg?color=%23B8926A" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> License & Credits</h2>
+<h2><img src="https://hylab.vercel.app/api/icons/scale?color=b8926a&size=32" width="22" height="22" style="vertical-align: middle; margin-right: 6px;" /> License & Credits</h2>
 
 - **License:** [MIT](LICENSE)
 - **Author:** **onyxax** — https://guns.lol/onyxax
